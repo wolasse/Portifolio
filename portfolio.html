@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wolasse Ramos | Desenvolvedor Java em formação</title>
+<meta name="claude:search" content="Site de portfólio pessoal de Wolasse Ramos, estudante de Análise e Desenvolvimento de Sistemas em transição para tecnologia. Mostra projetos em Java (app de chamada de clínica e scanner de segurança de sites), experiência, competências e contato. Visual limpo, de uma página, com tema claro e escuro.">
+<style>
+:root{--bg:#fafaf7;--card:#fff;--text:#1c1c1a;--muted:#5f5e5a;--line:#e3e1d8;--accent:#0f6e56;--accent-bg:#e1f5ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161614;--card:#1f1f1d;--text:#f1efe8;--muted:#a8a69c;--line:#35342f;--accent:#5dcaa5;--accent-bg:#0b3a2e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#161614;--card:#1f1f1d;--text:#f1efe8;--muted:#a8a69c;--line:#35342f;--accent:#5dcaa5;--accent-bg:#0b3a2e;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:18px;align-items:center;justify-content:flex-end;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+nav a{color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--accent)}
+nav .brand{margin-right:auto;color:var(--text);font-weight:600}
+header{padding:72px 0 48px}
+.tag{display:inline-block;background:var(--accent-bg);color:var(--accent);font-size:13px;padding:4px 12px;border-radius:999px;font-weight:600}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.1;margin:18px 0 14px}
+header p{font-size:18px;color:var(--muted);max-width:640px;margin:0 0 26px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;margin:0 10px 10px 0;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--bg)}
+.btn.ghost{color:var(--accent)}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-size:24px;margin:0 0 20px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{margin:0 0 6px;font-size:19px}
+.card p{margin:8px 0;color:var(--muted);font-size:15px}
+.status{font-size:12px;font-weight:600;color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--muted)}
+.job{margin-bottom:26px}
+.job h3{margin:0;font-size:17px}
+.job .when{color:var(--muted);font-size:14px;margin-bottom:6px}
+ul{margin:6px 0 0;padding-left:20px;color:var(--muted)}
+li{margin-bottom:4px}
+.skills{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.skills h3{font-size:15px;margin:0 0 8px}
+footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="#inicio">Wolasse Ramos</a>
+<a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a><a href="#competencias">Competências</a><a href="#contato">Contato</a>
+</div></nav>
+
+<header id="inicio"><div class="wrap">
+<span class="tag">Aberto a oportunidades</span>
+<h1>Olá, eu sou o Wolasse.<br>Desenvolvedor Java em formação.</h1>
+<p>Estudante de Análise e Desenvolvimento de Sistemas, vindo da gestão de tráfego pago. Uso a mentalidade de dados do marketing para construir software, e busco minha primeira vaga em tecnologia (estágio ou júnior).</p>
+<a class="btn primary" href="#projetos">Ver projetos</a>
+<a class="btn ghost" href="#contato">Entrar em contato</a>
+</div></header>
+
+<section id="projetos"><div class="wrap">
+<h2>Projetos</h2>
+<div class="grid">
+<div class="card">
+<h3>App de chamada para clínica</h3>
+<span class="status">Projeto de portfólio</span>
+<p>Aplicativo para organizar a chamada de pacientes em uma clínica, pensado para deixar o atendimento mais ágil e a fila mais clara para recepção e pacientes.</p>
+<div class="chips"><span class="chip">Java</span><span class="chip">Lógica de programação</span></div>
+</div>
+<div class="card">
+<h3>Site Security Scanner</h3>
+<span class="status">Em desenvolvimento</span>
+<p>Plataforma web de análise defensiva: o usuário informa a URL de um site próprio ou autorizado e recebe um relatório de verificações de segurança não destrutivas, como HTTPS, certificado e security headers. Cada achado vem com severidade, explicação do risco e como corrigir.</p>
+<div class="chips"><span class="chip">Java</span><span class="chip">Segurança web</span><span class="chip">Relatórios</span></div>
+</div>
+</div>
+</div></section>
+
+<section id="experiencia"><div class="wrap">
+<h2>Experiência</h2>
+<div class="job">
+<h3>Gestor de Tráfego Pago · Agência Pró Saúde</h3>
+<div class="when">Ago. 2024 – Atual</div>
+<ul>
+<li>Gerenciamento de 24 contas de anúncios no Meta Ads para clínicas odontológicas, com mais de 1.000 leads por mês.</li>
+<li>Redução de 40% no custo por lead com otimização de criativos, públicos e segmentações.</li>
+<li>Análise semanal de métricas e ajustes de campanha baseados em dados.</li>
+</ul>
+</div>
+<div class="job">
+<h3>Análise e Desenvolvimento de Sistemas · UNINASSAU</h3>
+<div class="when">2025 – Atual (conclusão prevista: dez. 2026)</div>
+<ul><li>Foco em desenvolvimento web e banco de dados.</li></ul>
+</div>
+</div></section>
+
+<section id="competencias"><div class="wrap">
+<h2>Competências</h2>
+<div class="skills">
+<div><h3>Desenvolvimento</h3><div class="chips"><span class="chip">Java (fundamentos)</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Git/GitHub</span><span class="chip">Banco de dados</span></div></div>
+<div><h3>Dados e marketing</h3><div class="chips"><span class="chip">Meta Ads</span><span class="chip">Análise de métricas</span><span class="chip">Geração de leads</span><span class="chip">Excel (básico)</span></div></div>
+<div><h3>Idiomas</h3><div class="chips"><span class="chip">Português (nativo)</span><span class="chip">Inglês (básico)</span></div></div>
+</div>
+</div></section>
+
+<section id="contato"><div class="wrap">
+<h2>Contato</h2>
+<p style="color:var(--muted);margin-top:0">Olinda – PE. Vamos conversar sobre oportunidades.</p>
+<a class="btn primary" href="mailto:wolassejads@gmail.com">wolassejads@gmail.com</a>
+<a class="btn ghost" href="https://www.linkedin.com/in/wolasse-joão-2133b0194" target="_blank" rel="noopener">LinkedIn</a>
+</div></section>
+
+<footer><div class="wrap">© 2026 Wolasse Ramos</div></footer>
+</body>
+</html>
